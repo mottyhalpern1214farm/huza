@@ -1,0 +1,416 @@
+FINCA
+ESTATE MANAGEMENT
+ 
+Standard Operating Procedures
+ 
+VERSION 1.0  |  APRIL 2026
+Confidential  |  Internal Use Only
+ 
+ 
+Property
+Lake | Farm | Golf Course
+Workers
+Boss + Jose (Head Worker)
+App
+Finca Estate App v1.0
+
+1.  PURPOSE AND SCOPE
+What this document covers and who it applies to
+ 
+This Standard Operating Procedure (SOP) defines how the Finca Estate Management App is used on a daily basis. It applies to all staff who interact with the app, including the Property Owner (Boss) and the Head Worker (Jose).
+ 
+The Finca app is a mobile and desktop web application that manages:
+	•	Daily task assignment and tracking
+	•	Worker attendance and shift timing
+	•	Supply requests and approvals
+	•	Estate zone monitoring (Lake, Farm, Golf)
+	•	AI-assisted task creation and worker support
+	•	Photo documentation for task completion
+ 
+App Access
+URL:  Open in any mobile browser or add to home screen as a web app
+Boss PIN:  1234     |     Worker PIN (Jose):  5678
+Works on:  iPhone, Android, iPad, Desktop
+No download required  -  runs directly in the browser
+ 
+
+2.  ROLES AND RESPONSIBILITIES
+Who does what inside the Finca app
+ 
+2.1  The Boss (Property Owner)
+The Boss has full access to every feature in the app. Responsibilities include:
+	•	Create and assign tasks to Jose
+	•	Approve or decline supply requests
+	•	Monitor daily performance and task completion rates
+	•	View Jose's hours worked and pay history
+	•	Use AI Quick Add to generate tasks by voice or text
+	•	Attach photos of problem areas when creating tasks
+	•	Review worker notes left on completed tasks
+ 
+2.2  Jose (Head Worker)
+Jose has a simplified view focused on his daily work. Responsibilities include:
+	•	Check in at the start of each shift
+	•	Complete assigned tasks in priority order
+	•	Start the task timer before beginning work
+	•	Take a photo before marking any task complete
+	•	Leave notes if a task needs more time or has issues
+	•	Submit supply requests when materials are needed
+	•	Check out at the end of each shift
+ 
+Important Rule
+Jose cannot see his hourly rate or total earnings inside the app.
+Only the Boss can view pay history and pending payment amounts.
+This is by design to keep financial information private.
+ 
+
+3.  DAILY WORKER PROCEDURE (JOSE)
+Step-by-step instructions for Jose's daily use of the app
+ 
+3.1  Starting the Shift
+Every morning Jose must follow these steps in order before beginning any work:
+ 
+1
+Open the App
+Jose
+Open the Finca app in the mobile browser. The painted background intro screen will appear.
+ 
+2
+Enter PIN
+Jose
+Select 'Jose' on the login screen. Enter PIN: 5678. Tap the number pad to enter digits.
+ 
+3
+Tap Check In
+Jose
+On the Home screen, tap the blue 'Check In' button. The shift timer starts automatically.
+ 
+4
+Submit Feedback
+Jose
+A popup will appear asking if anything can be improved. Submit a comment or tap Skip.
+ 
+5
+Review Tasks
+Jose
+Navigate to the Tasks tab. Review all assigned tasks organized by priority: Urgent, Important, Flexible.
+ 
+Task Priority System
+RED   =  URGENT       -  Must be done first. Drop everything.
+YELLOW =  IMPORTANT   -  Do today. Second priority after red.
+GREEN  =  FLEXIBLE    -  Do when time allows.
+
+Maximum 3 tasks shown per priority level at one time.
+ 
+3.2  Completing a Task
+Every task must follow this exact sequence. Skipping steps will prevent completion.
+ 
+1
+Tap the Task Card
+Jose
+Tap on the task to expand it. Read all steps carefully before starting.
+ 
+2
+Tap Start Timer
+Jose
+Tap 'Start Timer' to begin the countdown clock. The timer must be running before you work.
+ 
+3
+Complete the Steps
+Jose
+Follow each step listed in the task. Work through them in order.
+ 
+4
+Take a Photo
+Jose
+When finished, tap 'Take Photo to Complete'. The camera will open. Take a clear photo of the completed work. This is REQUIRED - you cannot complete the task without a photo.
+ 
+5
+Leave a Note
+Jose
+Optional but encouraged: type a short note if the task took longer than expected, had an issue, or needs follow-up.
+ 
+6
+Mark Complete
+Jose
+After the photo is confirmed, tap 'Mark Complete'. The task disappears from your list.
+ 
+Photo Requirement
+The app will NOT allow task completion without a photo.
+The photo must be taken from inside the app using the camera button.
+Photos are proof of work and are visible to the Boss.
+Take clear, well-lit photos that show the completed work clearly.
+ 
+3.3  Ending the Shift
+ 
+1
+Check Out
+Jose
+Return to the Home screen. Tap 'Check Out'. The shift timer stops and records your hours.
+ 
+2
+Review Hours
+Jose
+Navigate to the Hours tab to confirm today's hours were recorded correctly.
+ 
+3
+Exit App
+Jose
+Close the browser or tap the back button. No need to log out every time on your personal device.
+ 
+
+4.  DAILY BOSS PROCEDURE
+Step-by-step instructions for the Boss to manage the estate through the app
+ 
+4.1  Morning Routine
+The Boss should check the app each morning before Jose begins work:
+ 
+1
+Open App + Login
+Boss
+Open Finca app. Select 'Boss'. Enter PIN: 1234.
+ 
+2
+Review Overview
+Boss
+Check the Overview dashboard: how many tasks are due today, which zones need attention, Jose's check-in status.
+ 
+3
+Add Any New Tasks
+Boss
+Navigate to Add Task. Use AI Quick Add (voice or text) or Manual entry to add any new tasks for the day.
+ 
+4
+Approve Supplies
+Boss
+Check the Supply tab for any pending requests from Jose. Approve or decline each one.
+ 
+4.2  Creating a Task
+ 
+Option A: AI Quick Add (Recommended)
+The fastest way to create a task. Just describe it in plain words.
+ 
+1
+Go to Add Task
+Boss
+Tap the '+' button in the navigation bar or select 'Add Task' from the sidebar.
+ 
+2
+Speak or Type
+Boss
+Tap the microphone icon and say the task name, or type it in the text box. Examples: 'clean the lake dock urgent', 'feed animals this afternoon', 'charge golf carts'.
+ 
+3
+Tap Generate
+Boss
+Tap 'Generate with AI'. The AI creates a full task automatically: title, zone, priority, due time, step-by-step instructions, and time estimate.
+ 
+4
+Confirm
+Boss
+The task is added instantly and appears in Jose's task list.
+ 
+Option B: Attach a Photo Task
+Use this when you want Jose to see exactly what area needs work.
+ 
+1
+Take Photo First
+Boss
+At the top of the Add Task screen, tap 'Take Photo' or 'Upload'. Photograph the area that needs attention (a broken dock plank, dirty area, overgrown section, etc.).
+ 
+2
+Create Task
+Boss
+Use AI Quick Add or Manual entry to write the task instruction. Jose will see your photo as the task card background with the instruction text on top.
+ 
+Option C: Manual Entry
+For when you need full control over every detail of the task.
+	•	Title - What needs to be done
+	•	Zone - Lake, Farm, or Golf
+	•	Priority - Urgent, Important, or Flexible
+	•	Due Time - When it must be finished
+	•	Time Allowed - How many minutes the task should take
+	•	Steps - Write each step on a separate line
+ 
+4.3  Evening Review
+ 
+1
+Check Task Status
+Boss
+Open the Tasks tab. Review which tasks are done, which have worker notes, and which were not completed.
+ 
+2
+Review Jose Tab
+Boss
+Open the Jose tab to see today's hours, total tasks completed this week, and pending pay amount.
+ 
+3
+Plan Tomorrow
+Boss
+Add any tasks for the next day. Set priorities so Jose sees them first thing in the morning.
+ 
+
+5.  SUPPLY REQUEST PROCEDURE
+How to request and approve supplies through the app
+ 
+5.1  Jose Requests a Supply
+ 
+1
+Go to Supply Tab
+Jose
+Tap 'Supply' in the navigation bar.
+ 
+2
+Tap Request
+Jose
+Tap the '+ Request' button at the top right.
+ 
+3
+Fill in Details
+Jose
+Enter: Item name (or use voice button to speak it), Quantity, Unit (bags, gallons, boxes, etc.), and a brief note explaining why you need it.
+ 
+4
+Tap Send
+Jose
+Tap 'Send Request'. A confirmation message appears. The Boss will see it immediately.
+ 
+5.2  Boss Approves a Supply
+ 
+1
+Open Supply Tab
+Boss
+The number of pending requests shows next to the Supply tab. Open it to review.
+ 
+2
+Review Request
+Boss
+Read the item name, quantity, and Jose's note explaining why it is needed.
+ 
+3
+Approve or Decline
+Boss
+Tap 'Approve' (green button) to approve. Tap X (red button) to decline. Jose's view updates immediately.
+ 
+
+6.  ESTATE ZONE REFERENCE
+Zones managed through the Finca app
+ 
+Zone
+Typical Tasks
+Lake
+Dock safety, boat inspection, algae removal, perimeter checks, water quality monitoring
+Farm
+Livestock feeding, fence line inspection, health recording, equipment checks
+Golf
+Cart maintenance, tire pressure, battery charging, cart cleaning, course maintenance
+ 
+Each zone has a color-coded progress indicator visible to both the Boss and Jose. The percentage shown is how many tasks in that zone are completed for the day.
+ 
+
+7.  USING THE AI ASSISTANT
+How to get help from the built-in AI for both Boss and Jose
+ 
+Both the Boss and Jose have access to a built-in AI assistant. Navigate to the AI tab in the app to use it.
+ 
+7.1  What Jose Can Ask
+	•	How do I handle a supply shortage?
+	•	What is the best way to clean the dock area?
+	•	How do I check if a boat has a fuel issue?
+	•	What should I do if I notice a fence is broken?
+	•	How long should it take to feed all the livestock?
+ 
+7.2  What the Boss Can Ask
+	•	How should I plan this week's maintenance schedule?
+	•	What tasks should I prioritize before a guest arrival?
+	•	How do I know if Jose is on track today?
+	•	What are the signs that golf cart batteries need replacement?
+	•	How should I handle an urgent lake issue when I am not on property?
+ 
+7.3  Voice Input
+Both screens support voice input. Tap the microphone button next to any text field to speak instead of type. The app converts your speech to text automatically. This works on all phones in Chrome and Safari.
+ 
+
+8.  SECURITY AND PINS
+Access control for the Finca app
+ 
+User
+PIN  |  Access Level
+Boss
+1234
+Full access: all tasks, pay info, add/delete, approve supplies, Jose profile
+Jose
+5678
+Worker access: assigned tasks only, no pay info, supply requests, AI help, hours
+ 
+Security Notes
+Change the PINs to something private before going live with Claude Code + Firebase.
+Anyone who knows the Boss PIN has full control of the app.
+The current version stores data only in the browser session - it resets on refresh.
+For permanent data storage, deploy with Firebase (see deployment guide).
+ 
+
+9.  TROUBLESHOOTING
+Common issues and how to fix them
+ 
+Problem
+Likely Cause
+Fix
+App won't open
+No internet connection
+Connect to WiFi or mobile data then reload
+Camera won't open
+Browser doesn't have camera permission
+Go to phone Settings > Safari/Chrome > Camera > Allow
+Voice input not working
+Microphone permission denied
+Go to phone Settings > Safari/Chrome > Microphone > Allow
+Task timer not starting
+Start Timer button not tapped yet
+Tap 'Start Timer' first, then begin work
+Cannot complete task
+No photo taken yet
+Tap 'Take Photo to Complete' and take a clear photo first
+App resets after closing
+Browser session ended
+Normal behavior until Firebase is connected. Tasks reset on browser close.
+PIN not working
+Wrong user selected
+Make sure you selected 'Boss' or 'Jose' before entering the PIN
+AI not responding
+Connection issue
+Check internet connection. Try again in 10 seconds.
+ 
+
+10.  QUICK REFERENCE CARD
+Print this page and keep it on site
+ 
+JOSE - Every Day
+BOSS - Every Day
+1. Open app, enter PIN 5678
+2. Tap Check In
+3. Submit feedback (or skip)
+4. Open Tasks tab
+5. Start with RED tasks first
+6. Tap task > tap Start Timer
+7. Do the work
+8. Take a photo
+9. Leave a note if needed
+10. Mark Complete
+11. Repeat for all tasks
+12. Tap Check Out at end of day
+1. Open app, enter PIN 1234
+2. Check Overview dashboard
+3. Go to Add Task - create tasks
+4. Attach photos if needed
+5. Check Supply tab - approve requests
+6. Check throughout day
+7. Evening: review Tasks tab
+8. Evening: check Jose tab for hours
+9. Plan tasks for tomorrow
+
+Boss PIN: 1234
+Jose PIN:  5678
+ 
+ 
+FINCA Estate Management App  |  SOP Version 1.0  |  April 2026
+For internal use only. Do not distribute outside the estate.
